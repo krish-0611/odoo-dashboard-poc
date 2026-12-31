@@ -1,0 +1,24 @@
+{
+  "name": "server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "dev:live": "node --watch src/index.js --data-mode=live",
+    "dev:fixture": "node --watch src/index.js --data-mode=fixture",
+    "start": "node src/index.js",
+    "test": "vitest run",
+    "odoo:check": "node scripts/check-odoo.js",
+    "verify:live": "node scripts/verify-live.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.2",
+    "vitest": "^5.1.2"
+  }
+}

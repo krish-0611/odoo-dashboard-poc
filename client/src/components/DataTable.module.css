@@ -1,0 +1,145 @@
+.scroller {
+  /* Contains absolutely positioned hidden text so it cannot widen the page. */
+  position: relative;
+  overflow-x: auto;
+}
+
+.scroller:focus-visible {
+  outline-offset: -2px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: 12px var(--space-2);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.table th:first-child,
+.table td:first-child {
+  padding-left: var(--space-3);
+}
+
+.table th:last-child,
+.table td:last-child {
+  padding-right: var(--space-3);
+}
+
+.table th {
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-canvas);
+  color: var(--color-muted-strong);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+}
+
+.table tbody tr + tr td {
+  border-top: 1px solid var(--color-border);
+}
+
+.table .numeric {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.strong {
+  font-weight: var(--weight-medium);
+}
+
+.table tbody tr {
+  transition: background-color var(--transition-fast);
+}
+
+.table tbody tr:hover {
+  background: var(--color-surface-subtle);
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+.table .action {
+  width: 1%;
+  text-align: right;
+}
+
+.missing {
+  color: var(--color-muted);
+}
+
+.link,
+.sort {
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: inherit;
+  font-weight: inherit;
+  text-align: left;
+}
+
+.link {
+  color: var(--color-primary-hover);
+  font-weight: var(--weight-medium);
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.sort {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.sort:hover,
+.sort[data-active='true'] {
+  color: var(--color-text);
+}
+
+.note {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-half) 12px;
+  padding: var(--space-1) var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+
+.compact th,
+.compact td {
+  padding-inline: var(--space-1);
+  font-size: var(--text-sm);
+}
+
+.compact th {
+  white-space: normal;
+}
+
+.compact td:nth-child(2) {
+  min-width: 110px;
+  white-space: normal;
+}
+
+@media (max-width: 768px) {
+  .note {
+    padding-inline: var(--space-2);
+  }
+
+  .table th:first-child,
+  .table td:first-child {
+    padding-left: var(--space-2);
+  }
+
+  .table th:last-child,
+  .table td:last-child {
+    padding-right: var(--space-2);
+  }
+}

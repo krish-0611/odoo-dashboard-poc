@@ -1,0 +1,68 @@
+/* Design tokens from docs/05-ui-ux-guidelines.md */
+:root {
+  /* Surfaces and text */
+  --color-canvas: #f5f7fa;
+  --color-surface: #ffffff;
+  --color-navy: #14233b;
+  --color-navy-raised: #24385a;
+  --color-on-navy: #ffffff;
+  --color-on-navy-muted: #c3cede;
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-primary-on-navy: #60a5fa;
+  --color-primary-soft: #eef4ff;
+  --color-surface-subtle: #f9fafc;
+  --color-backdrop: rgb(20 35 59 / 45%);
+  --color-text: #17243b;
+  /* Use on white surfaces; it falls just below AA contrast on the canvas. */
+  --color-muted: #65748a;
+  --color-muted-strong: #526178;
+  --color-border: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+
+  /* Status */
+  --color-success: #166534;
+  --color-success-bg: #e8f6ed;
+  --color-warning: #8a4b08;
+  --color-warning-bg: #fdf1dc;
+  --color-error: #b42318;
+  --color-error-bg: #fdecea;
+  --color-info: #1d4ed8;
+  --color-info-bg: #e8f0fe;
+  --color-neutral: #475569;
+  --color-neutral-bg: #eef2f6;
+
+  /* Typography */
+  --font-sans: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --text-sm: 0.8125rem;
+  --text-base: 0.875rem;
+  --text-lg: 1rem;
+  --text-xs: 0.75rem;
+  --text-title: 1.5rem;
+  --text-kpi: 1.875rem;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --line-height: 1.5;
+
+  /* Spacing on an 8px scale */
+  --space-half: 4px;
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 40px;
+
+  /* Shape */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-full: 999px;
+  --shadow-sm: 0 1px 2px rgb(20 35 59 / 6%);
+  --shadow-drawer: 0 0 32px rgb(20 35 59 / 20%);
+  --control-height: 38px;
+  --focus-ring: 2px solid var(--color-primary);
+
+  /* Layout and motion */
+  --sidebar-width: 240px;
+  --content-max-width: 1440px;
+  --transition-fast: 120ms ease;
+}

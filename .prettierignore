@@ -1,0 +1,8 @@
+node_modules
+dist
+coverage
+package-lock.json
+
+# Keep the original planning documents untouched
+/docs/
+CURSOR_MASTER_PROMPT.md
